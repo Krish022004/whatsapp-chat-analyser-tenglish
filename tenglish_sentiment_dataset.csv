@@ -1,0 +1,201 @@
+id,text,label,sentiment_label
+1,"bro chala happy ga unna today, interview aipoindi super ga",2,Positive
+2,"yaar nenu chala excited ga feel avutunna, results baaga vachay",2,Positive
+3,"manchi news da, offer letter vacchindi finally 😊",2,Positive
+4,"super aithe bro, project complete chesamu successfully",2,Positive
+5,"chala baaga cheppav da, correct ga analyze chesav",2,Positive
+6,"enti ra, nuvvu chala talented ga unnav bro honestly",2,Positive
+7,"today chala fun ga undi, outing baaga enjoyable aiindi",2,Positive
+8,"nenu chala grateful ga feel avutunna, thanks ra",2,Positive
+9,"meeting super ga aipoindi, client chala happy ayyadu",2,Positive
+10,bro chala proud ga feel avutunna nee gurinchi,2,Positive
+11,"result chala baaga vacchindi yaar, pass ayyamu 😄",2,Positive
+12,"idi chala manchi opportunity ra, miss avokku",2,Positive
+13,"nuvvu cheppindi correct da, ala chesthe super avutundi",2,Positive
+14,"today chala productive ga undi bro, chala work chesamu",2,Positive
+15,"internship confirm aiindi da finally, chala happy 🎉",2,Positive
+16,"exam chala baaga rasanu, confident ga feel avutunna",2,Positive
+17,"nee help chala useful ga undi ra, thank you so much",2,Positive
+18,"project demo chala well ga aipoindi, sir appreciate chesadu",2,Positive
+19,"yaar idi chala interesting topic, baaga like chesanu",2,Positive
+20,"bro life chala set ga undi now, tension ledu 😊",2,Positive
+21,"chala manchi food da, mom chala baaga chesindi",2,Positive
+22,"placement aiindi ra finally, chala relief ga undi",2,Positive
+23,"nuvvu chala strong da honestly, admire chesatanu ninu",2,Positive
+24,today presentation chala smooth ga aipoindi bro,2,Positive
+25,"gym progress chala baaga kanipistuundi, motivated ga unna",2,Positive
+26,"idi chala creative idea ra, implement cheyyali definitely",2,Positive
+27,"weekend trip chala fun aiindi yaar, memories chala baaga unnay",2,Positive
+28,"bro nee attitude chala positive ga undi, inspire avutunna",2,Positive
+29,"marks chala baaga vachay da, parents happy ayyaru",2,Positive
+30,"nenu chala enjoy chesanu today, stress ledu at all 🙌",2,Positive
+31,"idi manchi decision ra, correct ga choose chesav",2,Positive
+32,"team work chala smooth ga aiindi, everyone cooperate chesaru",2,Positive
+33,"new job chala baaga undi da, package kuda manchi ga undi",2,Positive
+34,"nee code chala clean ga undi ra, well written",2,Positive
+35,"today chala relaxed ga feel avutunna bro, stress free day",2,Positive
+36,"festival chala baaga celebrate chesamu, family time super undi",2,Positive
+37,"yaar nuvvu chala helpful ra, always support chestav",2,Positive
+38,"project submission aiindi da, relief chala baaga undi now",2,Positive
+39,"oka manchi news cheppali, promotion vacchindi finally 🎊",2,Positive
+40,"bro today chala energetic ga feel avutunna, workout baaga aiindi",2,Positive
+41,"nee confidence chala inspiring ra, nuvvu chala strong",2,Positive
+42,"college life chala enjoy chesamu, memories chala sweet ga unnay",2,Positive
+43,"idi chala baaga explained da, concept clear aiindi",2,Positive
+44,"nenu chala lucky ra, ila manchi friends unnaru",2,Positive
+45,"hackathon win chesamu bro, chala thrilling experience aiindi 🏆",2,Positive
+46,"today movie chala baaga undi yaar, enjoyed a lot",2,Positive
+47,"nee suggestion chala helpful aiindi ra, thanks da",2,Positive
+48,"business idea chala baaga undi bro, implement chesthe hit avutundi",2,Positive
+49,"chala manchi opportunity ra idi, grab cheseyyi",2,Positive
+50,"nuvvu chala improve ayyav da, progress baaga kanipistuundi",2,Positive
+51,"today chala baaga sleep chesanu, fresh ga feel avutunna 😴✨",2,Positive
+52,"reunion chala fun aiindi ra, everyone chala happy ga unnaru",2,Positive
+53,"idi chala smart solution da, appreciate chestunna",2,Positive
+54,"bro nee work ethic chala admirable ra, nuvvu grind chestav",2,Positive
+55,"scholarship confirm aiindi da, chala excited ga unna 🎓",2,Positive
+56,"today cricket chala baaga aadamu, team win chesindi",2,Positive
+57,"nee explanation chala clear ga undi ra, easy ga understand ayyindi",2,Positive
+58,"chala manchi vibes ra today, everything positive ga undi",2,Positive
+59,nenu chala satisfied ga feel avutunna this week,2,Positive
+60,"bro idi chala epic da, life lo best moment idi",2,Positive
+61,"assignment baaga chesanu ra, confident ga submit chesanu",2,Positive
+62,"today chala productive meeting aiindi, everything on track",2,Positive
+63,nee presence chala positive energy testaadi ra bro,2,Positive
+64,"result announce aiindi, distinction vacchindi yaar 😊🎉",2,Positive
+65,"idi chala baaga work chesindi da, output super ga undi",2,Positive
+66,"bro nenu chala content ga unna life lo, grateful",2,Positive
+67,"new project chala interesting ra, enjoy chestunna working on it",2,Positive
+68,"today chala baaga feel avutunna, everything smooth ga aiindi",2,Positive
+69,"nuvvu always chala supportive ra, never forget that",2,Positive
+70,"idi manchi start da, inka baaga improve avutundi",2,Positive
+71,"bro chala tired ga unna, rest kuda ledu last week",0,Negative
+72,"yaar idi chala frustrating ra, emi chesina work avvatledu",0,Negative
+73,"exam chala badly rasanu da, fail avutanemo ani fear ga undi",0,Negative
+74,"nenu chala stressed ga feel avutunna, pressure chala ekkuva",0,Negative
+75,"idi chala disappoint chesindi ra, expectations meet avvaledu",0,Negative
+76,"bro chala bore ga undi today, emi cheyyalani leka",0,Negative
+77,"project fail aiindi da, chala hard work chesamu waste aiindi",0,Negative
+78,"nuvvu ala cheppakunda untey manchi aiindira, hurt chesav",0,Negative
+79,"chala sad ga feel avutunna yaar, emi okay ga ledu",0,Negative
+80,"interview reject chesaru bro, chala low ga feel avutunna 😔",0,Negative
+81,"idi chala unfair ra, nenu emi chesanu ani blame chesaru",0,Negative
+82,"today chala bad day da, nothing went right at all",0,Negative
+83,"nenu chala alone ga feel avutunna, nobody understands bro",0,Negative
+84,"deadline miss aiindi ra, manager chala angry ayyadu",0,Negative
+85,"chala demotivated ga unna yaar, continue cheyyalani ledu",0,Negative
+86,"bro nenu chala hurt ayyanu, adi expect chesaledu",0,Negative
+87,"result chala badly vacchindi da, parents upset ayyaru 😢",0,Negative
+88,"idi chala waste of time ra, emi gain ledu",0,Negative
+89,"nuvvu cheppindi wrong ra, ala chesthe problem avutundi",0,Negative
+90,"chala anxious ga feel avutunna bro, future gurinchi tension",0,Negative
+91,"today chala rough da, emi smooth ga avvatledu",0,Negative
+92,"placement aiyledu ra, chala disappointed ga unna",0,Negative
+93,"nenu chala guilty ga feel avutunna, mistake chesanu bro",0,Negative
+94,"team lo chala conflicts unnay ra, atmosphere toxic ga undi",0,Negative
+95,"chala overthink chestunaanu yaar, sleep kuda ravatledu",0,Negative
+96,"bro idi chala painful ra, words chala hurt chesay",0,Negative
+97,"college chala boring aiindi da, motivation ledu at all",0,Negative
+98,"nuvvu ignore chesav bro, chala bad feel aiindi",0,Negative
+99,"project lo chala bugs unnay ra, fix chesina chesina vastunnay",0,Negative
+100,"chala helpless ga feel avutunna yaar, emi cheyyaleni situation",0,Negative
+101,"bro today chala irritated ga unna, everything annoying ga undi",0,Negative
+102,"nenu chala exhausted ra, body and mind both tired",0,Negative
+103,"idi chala unfair decision da, accept cheyyatam kashtam",0,Negative
+104,"friendship chala hurt chesindi ra, trust break aiindi",0,Negative
+105,"chala negative thoughts vastunnay bro, control cheyyatam kashtam",0,Negative
+106,"today presentation disaster aiindi da, chala embarrassed ga unna",0,Negative
+107,"nuvvu always late avutav ra, chala frustrating idi",0,Negative
+108,"chala money problems unnay yaar, stress chala ekkuva",0,Negative
+109,"bro nenu chala broken ga feel avutunna, things bad ga unnay",0,Negative
+110,"idi chala worst experience ra, repeat chesukokudadhu",0,Negative
+111,"health chala bad ga undi da, doctor ki vellali",0,Negative
+112,"nenu chala regret chestunna ra, ala cheyyakunday untey manchi",0,Negative
+113,"chala fights aiinnay bro, relationship strain lo undi",0,Negative
+114,"today chala low energy ga unna ra, emi cheyyalani ledu",0,Negative
+115,"idi chala sad situation da, emi cheyyaleni state lo unna",0,Negative
+116,"nuvvu cheppindi chala hurt chesindi ra, think chesukoni cheppu",0,Negative
+117,"chala failures unnay yaar, confidence chala down aiindi",0,Negative
+118,"bro rejected aiipoyanu again, chala hopeless ga feel avutunna",0,Negative
+119,"network issues chala annoy chestunnay ra, work avvatledu emi",0,Negative
+120,today chala overwhelmed ga feel avutunna bro 😔,0,Negative
+121,"nenu chala miss chestunna ra, chala gap aiindi between us",0,Negative
+122,"idi chala terrible idea da, ala chesthe worse avutundi",0,Negative
+123,"chala hard work chesanu but recognition ledu bro, unfair",0,Negative
+124,"today chala cry ga feel aiindi yaar, emi okay ledu",0,Negative
+125,"bro nuvvu ala chesav ani expect chesaledu, disappointed",0,Negative
+126,"chala sleep deprivation ra, properly rest chesina time ledu",0,Negative
+127,"idi chala bad timing da, worst moment lo vacchindi",0,Negative
+128,"nenu chala fed up ra, ika cheyyalani ledu idi",0,Negative
+129,"college politics chala toxic yaar, tired of all this drama",0,Negative
+130,"bro today chala angry ga unna, control cheyyatam kashtam 😤",0,Negative
+131,"results chala badly vacchay da, studied hard but no use",0,Negative
+132,"nuvvu chala selfish ga behave chesav ra, hurt aiindi",0,Negative
+133,"chala dark thoughts vastunnay bro, emi okay ga ledu",0,Negative
+134,"today chala waste aiindi ra, emi useful ga chesanu ledu",0,Negative
+135,"bro idi chala painful experience da, forget cheyyatam kashtam",0,Negative
+136,"nenu chala disappointed ra with myself, below expectations",0,Negative
+137,"chala problems unnay yaar, oka daniki solution aithe inkoka vastuundi",0,Negative
+138,"today chala dull ga undi bro, motivation zero ga undi",0,Negative
+139,"idi chala bad news ra, process cheyyatam kashtam aiindi",0,Negative
+140,"nuvvu understand chesukoledu ra, chala frustrating idi bro",0,Negative
+141,"bro tomorrow meeting undi, time enti ra?",1,Neutral
+142,"yaar nenu library ki veltunna, work chesukuntanu",1,Neutral
+143,"enti da plan today, emi chestuunnav?",1,Neutral
+144,"nenu class ki veltunna ra, lunch ki call chesaanu",1,Neutral
+145,bro assignment submit chesav a? deadline today undi,1,Neutral
+146,"yaar ikkada wifi baaga ledu, hotspot share cheyyagalava?",1,Neutral
+147,"meeting 3 ki undi ra, attend avutunnava?",1,Neutral
+148,"nenu canteen lo unna bro, veltunnava?",1,Neutral
+149,"enti ra, project status enti aiindi?",1,Neutral
+150,"bro notes share chesav a, class miss ayyanu",1,Neutral
+151,"yaar tomorrow test undi, prepare chesukuntunnava?",1,Neutral
+152,"nenu ikkade unna ra, call chesthe attend chestanu",1,Neutral
+153,"ela undi bro, chala days aiindi matladina",1,Neutral
+154,"enti da, ikkade entunnav last few days",1,Neutral
+155,"bro lab ki veltunna, lunchtime ki vachestanu",1,Neutral
+156,yaar submission date extend aiinda ra?,1,Neutral
+157,"nenu coffee teestunaanu, nuvvu kavala?",1,Neutral
+158,"bro ikkada parking ledu ra, different place lo park chesanu",1,Neutral
+159,enti da result date confirm aiindha?,1,Neutral
+160,"yaar nenu work lo unna, evening ki talk chestanu",1,Neutral
+161,"bro group meeting arrange cheyyali ra, when free?",1,Neutral
+162,"nenu reading chestunna ra, disturb cheyyakku",1,Neutral
+163,"enti ra, hostel lo power cut aiindha?",1,Neutral
+164,"bro tomorrow holiday undi a ra, confirm ga cheppu",1,Neutral
+165,"yaar code review chesavaa, pull request raise chesanu",1,Neutral
+166,"nenu gym ki veltunna da, 1 hour lo vachestanu",1,Neutral
+167,"enti bro, new semester schedule vacchinda?",1,Neutral
+168,"yaar ikkada signal ledu, whatsapp lo message cheyyi",1,Neutral
+169,"bro lunch chesav a, canteen lo unnav a?",1,Neutral
+170,nenu project report type chestunna ra,1,Neutral
+171,"enti da, sir class cancel chesadu a today?",1,Neutral
+172,"bro tomorrow early ga ravali ra, 8 ki starts",1,Neutral
+173,"yaar idi download chesukuntav a, link share chesanu",1,Neutral
+174,"nenu bus lo unna ra, 20 mins lo vachestanu",1,Neutral
+175,"enti bro, ikkada chala people unnaru today",1,Neutral
+176,"yaar fees pay chesav a, last date tomorrow",1,Neutral
+177,"bro document ready chesav a, submission tomorrow",1,Neutral
+178,"nenu dinner chestunaanu ra, call chesthe attend chestanu",1,Neutral
+179,"enti da, group lo emi update vacchinda?",1,Neutral
+180,"bro laptop battery low ga undi, charger unnada?",1,Neutral
+181,"yaar ikkada temperature chala ga undi, AC pani cheyyatledu",1,Neutral
+182,"nenu ikkade study chestunna ra, library lo unna",1,Neutral
+183,"enti bro, project demo date fix aiindha?",1,Neutral
+184,yaar attendance percentage check chesav a?,1,Neutral
+185,"bro nenu update chesaanu ra, check cheyyi once",1,Neutral
+186,"enti da, canteen today emi undi?",1,Neutral
+187,"nenu ikkade wait chestunna ra, vachestav a?",1,Neutral
+188,"bro idi forward chesav a, important message undi",1,Neutral
+189,yaar tomorrow presentation ki ready ga unnav a?,1,Neutral
+190,"nenu notes prepare chestunna bro, exam ki",1,Neutral
+191,"enti ra, hostel mess food today enti undi?",1,Neutral
+192,"bro ikkada net slow ga undi, zoom join avvatledu",1,Neutral
+193,"yaar resume update chesav a, placement season start aiindi",1,Neutral
+194,"nenu sleep chestunna ra, morning ki talk chestanu",1,Neutral
+195,"enti da, sir extra class announce chesadu a?",1,Neutral
+196,"bro lab report submit chesav a, tomorrow last date",1,Neutral
+197,"yaar ikkade unnav a, nenu vachestunna",1,Neutral
+198,"nenu ikkade work chestunna ra, focus lo unna",1,Neutral
+199,"enti bro, project folder share chesav a google drive lo?",1,Neutral
+200,"yaar tomorrow ki plan enti, confirm ga cheppu ra",1,Neutral

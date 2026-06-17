@@ -1,0 +1,20 @@
+streamlit==1.45.1
+pandas==2.2.3
+numpy==1.26.4
+nltk==3.9.1
+spacy==3.8.4
+textblob==0.18.0.post0
+transformers==4.47.1
+torch==2.5.1
+gensim==4.3.3
+scikit-learn==1.6.1
+matplotlib==3.10.0
+seaborn==0.13.2
+wordcloud==1.9.4
+emoji==2.14.1
+plotly==5.24.1
+langdetect==1.0.9
+
+# After pip install, run:
+# python -m spacy download en_core_web_sm
+# python -c "import nltk; nltk.download('punkt'); nltk.download('punkt_tab'); nltk.download('stopwords'); nltk.download('wordnet'); nltk.download('averaged_perceptron_tagger'); nltk.download('averaged_perceptron_tagger_eng')"
